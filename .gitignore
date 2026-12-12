@@ -1,0 +1,27 @@
+# Biến môi trường & bí mật
+.env
+.env.local
+
+# Vector store sinh tự động
+vectorstore/
+
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# Cache & file biên dịch Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
